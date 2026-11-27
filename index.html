@@ -1,19 +1,99 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>School Poll Demo</title>
-<style>
-*{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:#f2f5fa;
-  color:#172b4d;
-}
-header{
-  background:#102b55;
-  color:white;
-  padding:25px 18px;
-  text-align:center;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wasserman Next Generation Student Influencers</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f5fa;
+      color: #172b4d;
+    }
+
+    header {
+      background: #102b55;
+      color: white;
+      text-align: center;
+      padding: 28px 15px;
+    }
+
+    header h1 {
+      font-size: 23px;
+      margin: 0;
+    }
+
+    main {
+      max-width: 430px;
+      margin: 55px auto;
+      padding: 30px 22px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px #00000012;
+      text-align: center;
+    }
+
+    h2 { margin-top: 0; }
+
+    p {
+      color: #58677d;
+      line-height: 1.6;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      margin-top: 20px;
+      background: #1769aa;
+      color: white;
+      border: none;
+      border-radius: 7px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .notice {
+      font-size: 13px;
+      margin-top: 20px;
+    }
+
+    footer {
+      text-align: center;
+      color: #667085;
+      font-size: 13px;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Wasserman Next Generation Student Influencers</h1>
+  </header>
+
+  <main>
+    <h2>Student Login</h2>
+
+    <p>
+      Welcome! Sign in using your official
+      school Microsoft account.
+    </p>
+
+    <button onclick="alert('Microsoft sign-in will be enabled after your school approves the connection.')">
+      Continue with Microsoft
+    </button>
+
+    <p class="notice">
+      Secure school account authentication will be required.
+    </p>
+  </main>
+
+  <footer>
+    Wasserman Next Generation Student Influencers
+  </footer>
+</body>
+</html>
